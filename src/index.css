@@ -1,0 +1,47 @@
+body {
+    font-family: Georgia, "Times New Roman", serif;
+    background: #ffffff;
+    color: #111;
+    margin: 0;
+}
+.container {
+    max-width: 800px;
+    margin: auto;
+    padding: 50px 20px;
+}
+h1 {
+    font-size: 32px;
+    margin-bottom: 5px;
+}
+h2 {
+    margin-top: 40px;
+    font-size: 20px;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 5px;
+}
+p {
+    font-size: 16px;
+}
+.subtitle {
+    color: #555;
+    font-size: 18px;
+}
+.contact {
+    margin-top: 10px;
+    font-size: 14px;
+    color: #444;
+}
+ul {
+    padding-left: 18px;
+}
+li {
+    margin-bottom: 6px;
+}
+.date {
+    float: right;
+    color: #777;
+    font-size: 14px;
+}
+.clear {
+    clear: both;
+}
